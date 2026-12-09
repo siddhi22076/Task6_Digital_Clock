@@ -1,0 +1,197 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #080f20;
+    color: white;
+}
+
+.clock-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+
+    background:
+        radial-gradient(circle at 20% 20%, #142d50, transparent 40%),
+        radial-gradient(circle at 80% 80%, #102b3c, transparent 40%),
+        #080f20;
+}
+
+.clock-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 55px 35px;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(120, 220, 255, 0.2);
+    border-radius: 25px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.top-label {
+    color: #69dfff;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.clock-icon {
+    font-size: 45px;
+    color: #69dfff;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #a5b7cc;
+    font-size: 14px;
+    margin-bottom: 45px;
+}
+
+.time-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.time {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    color: #70e4ff;
+
+    text-shadow:
+        0 0 10px #39cfff,
+        0 0 25px rgba(57, 207, 255, 0.5);
+}
+
+.colon {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 55px;
+    color: #ffffff;
+    animation: blink 1s infinite;
+}
+
+.ampm {
+    color: #9beaff;
+    font-size: 15px;
+    font-weight: 600;
+    align-self: center;
+    margin-left: 5px;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.3;
+    }
+}
+
+.date-display {
+    color: #d4e3f0;
+    margin-bottom: 40px;
+    line-height: 1.9;
+}
+
+#day {
+    font-size: 19px;
+    font-weight: 600;
+    color: #70e4ff;
+}
+
+#date {
+    font-size: 14px;
+    color: #a5b7cc;
+}
+
+.format-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.format-section span {
+    font-size: 13px;
+    color: #a5b7cc;
+}
+
+.format-section button {
+    padding: 11px 20px;
+    border: 1px solid #55d9ff;
+    border-radius: 30px;
+    background: transparent;
+    color: #70e4ff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.format-section button:hover {
+    background: #55d9ff;
+    color: #080f20;
+    box-shadow: 0 0 20px #55d9ff66;
+}
+
+.footer {
+    margin-top: 50px;
+    color: #70849a;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.footer span {
+    color: #70e4ff;
+}
+
+@media (max-width: 550px) {
+    .clock-card {
+        padding: 45px 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .time-display {
+        gap: 5px;
+    }
+
+    .time {
+        font-size: clamp(35px, 10vw, 48px);
+    }
+
+    .colon {
+        font-size: 35px;
+    }
+
+    .ampm {
+        font-size: 11px;
+    }
+
+    .top-label {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+}
